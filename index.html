@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Love Letter Buat Kamu 💌</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;500;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- dekorasi melayang -->
+  <div class="floaties" id="floaties" aria-hidden="true"></div>
+
+  <!-- ========== LAYAR AWAL ========== -->
+  <main class="stage" id="stage">
+    <div class="deco deco-1">🌸</div>
+    <div class="deco deco-2">🎀</div>
+    <div class="deco deco-3">⭐</div>
+    <div class="deco deco-4">🧸</div>
+    <div class="deco deco-5">🌷</div>
+    <div class="deco deco-6">✨</div>
+    <div class="deco deco-7">🐰</div>
+    <div class="deco deco-8">💗</div>
+
+    <p class="pre-title">ada surat kecil buat kamu~</p>
+
+    <div class="envelope-wrap" id="envelopeWrap">
+      <div class="envelope" id="envelope">
+        <div class="env-back"></div>
+
+        <!-- surat di dalam amplop -->
+        <div class="paper" id="paper">
+          <div class="paper-inner">
+            <div class="paper-top">
+              <span class="stamp">💌</span>
+              <h1 class="to">Untuk <span id="nameTo">Sayangku</span> 🎀</h1>
+            </div>
+
+            <div class="letter-body" id="letterBody">
+              <p>Semangatt yaa sayangkuu 🥰</p>
+              <p>I know kita lagi berjauhan, tapi aku bakal tetep semangatin kamu pakai cara apapun. Dari jauh pun, aku selalu ada di sini buat kamuuu </p>
+              <p>Apapun yang terjadi nanti, <b>I always proud of you</b>. Mau hasilnya gimana pun, kamu udah berjuang keras dan itu udah keren banget</p>
+              <p>Kalau capek, istirahat sebentar yaa. Minum air, tarik napas pelan-pelan, terus lanjut lagi. Kamu pasti bisa, aku percaya banget sama kamuuu </p>
+              <p>Jangan lupa sarapan, jangan begadang kebanyakan, dan berdoa sebelum mulai ujian yaa. Semua yang udah kamu pelajari pasti kebuka pas dibutuhin </p>
+              <p>Okkeiii??? Semangattt cantikkk! Habis ujian nanti, kalo cape kitaa call yaaaa </p>
+              <p class="sign">Dengan sayang,<br /><span id="nameFrom">Petet</span> 💕</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="env-front"></div>
+        <div class="env-flap" id="flap"></div>
+        <div class="seal" id="seal">💗</div>
+      </div>
+    </div>
+
+    <button class="open-btn" id="openBtn">
+      <span>Open the letter</span> <i>💌</i>
+    </button>
+    <p class="hint" id="hint">klik tombolnya yaa 👆</p>
+  </main>
+
+  <!-- tombol musik -->
+  <button class="music-btn" id="musicBtn" aria-label="Putar atau jeda musik" hidden>
+    <span class="disc" id="disc">🎵</span>
+    <span class="music-text">Tulus &middot; Jatuh Suka</span>
+  </button>
+
+  <!-- toast -->
+  <div class="toast" id="toast" role="status"></div>
+
+  <!-- audio lokal (taruh file lagu di assets/jatuh-suka.mp3) -->
+  <audio id="song" src="TULUS - Jatuh Suka (Official Lyric Video).mp3" preload="auto" loop></audio>
+
+  <!-- pemutar YouTube cadangan (aktif kalau YOUTUBE_ID diisi di js/config.js) -->
+  <div id="ytHolder" class="yt-holder" aria-hidden="true"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
